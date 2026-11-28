@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 15h | 12 |
+| Week 2 | Tier 1 | 14.9h | 12 |
 
 ## Contents
 
@@ -150,7 +150,7 @@ formatting all the pieces together to make it printable. I also had to split up 
 
 ### 2026-11-28: ![Screenshot from 2026-11-28 22-34-31](https://halflife.hackclub-assets.com/sessions/iPQiPBB3YAqPu4RFe838ZhRAebDnRFaL/a848e0cc1fc8ef6cce40af33653ec5bec88ce84415fce443c4259559e9026abb.png)
 
-**0.2h**
+**0.1h**
 
 ![Screenshot from 2026-11-28 22-34-31](https://halflife.hackclub-assets.com/sessions/iPQiPBB3YAqPu4RFe838ZhRAebDnRFaL/a848e0cc1fc8ef6cce40af33653ec5bec88ce84415fce443c4259559e9026abb.png)
 
